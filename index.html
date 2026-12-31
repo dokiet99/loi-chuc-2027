@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e8eb">
+  <title>Gửi vợ iu — Chào năm mới 2027 ❤️</title>
+  <style>
+    :root { --rose:#a84f66; --ink:#49343a; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; min-height:100vh; color:var(--ink);
+      font-family: "Segoe UI", Arial, Tahoma, sans-serif;
+      background:#f7e7ea; position:relative; overflow-x:hidden;
+      -webkit-font-smoothing:antialiased;
+    }
+    /* Giữ ảnh couple.jpg làm nền; đặt cùng thư mục với index.html */
+    body::before {
+      content:""; position:fixed; inset:0; z-index:0;
+      background-image:url("./couple.jpg");
+      background-size:cover; background-position:center 42%;
+      background-repeat:no-repeat; transform:scale(1.02);
+    }
+    body::after {
+      content:""; position:fixed; inset:0; z-index:1;
+      background:linear-gradient(135deg,rgba(255,248,246,.66),rgba(248,222,229,.62));
+      backdrop-filter:blur(2px);
+    }
+    .page {
+      min-height:100vh; display:flex; justify-content:center; align-items:center;
+      padding:32px 16px; position:relative; z-index:2;
+    }
+    .card {
+      width:min(100%,660px); padding:clamp(26px,6vw,58px);
+      border:1px solid rgba(255,255,255,.85); border-radius:26px;
+      background:rgba(255,250,246,.95);
+      box-shadow:0 22px 70px rgba(93,48,61,.18);
+    }
+    .eyebrow {
+      text-align:center; font-size:11px; font-weight:700;
+      letter-spacing:.22em; color:#ad7180; text-transform:uppercase;
+    }
+    .flower { text-align:center; font-size:38px; margin:18px 0 10px; }
+    h1 {
+      margin:0; text-align:center; color:var(--rose);
+      font:400 clamp(40px,8vw,66px)/1.12 Georgia,"Times New Roman",serif;
+    }
+    .subtitle {
+      text-align:center; margin-top:12px; font-size:13px;
+      letter-spacing:.06em; color:#947780;
+    }
+    .rule { height:1px; background:#ead9d9; margin:34px 0 24px; }
+    .intro { text-align:center; color:var(--rose); font-size:29px; margin:0 0 22px; }
+    .message {
+      font-size:17px; line-height:1.9; margin:0 0 14px;
+      overflow-wrap:break-word; word-break:normal;
+      white-space:normal; letter-spacing:normal;
+    }
+    .sign {
+      text-align:right; color:var(--rose);
+      font:italic 20px/1.55 Georgia,"Times New Roman",serif; margin-top:25px;
+    }
+    .ending {
+      text-align:center; color:var(--rose); font-size:22px;
+      font-weight:600; margin-top:28px;
+    }
+    .heart { color:#d65d7a; display:inline-block; animation:pulse 1.5s infinite; }
+    .music { text-align:center; color:#9c7d83; font-size:12px; margin-top:20px; }
+    .footer { text-align:center; color:#ad9297; font-size:11px; margin-top:30px; }
+    .open-wrap { text-align:center; margin-top:30px; }
+    button {
+      border:0; border-radius:999px; padding:14px 24px;
+      background:linear-gradient(135deg,#b65a72,#d58a9b);
+      color:white; font:600 14px "Segoe UI",Arial,Tahoma,sans-serif;
+      cursor:pointer; box-shadow:0 8px 22px rgba(182,90,114,.25);
+    }
+    button:hover { filter:brightness(1.05); transform:translateY(-1px); }
+    #letter { display:none; }
+    #letter.visible { display:block; }
+    /* Nội dung được gõ theo cụm ký tự Unicode để dấu tiếng Việt luôn đi cùng chữ. */
+    .reveal-line { min-height:1.9em; }
+    .intro { opacity:0; transform:translateY(7px); transition:opacity .6s ease,transform .6s ease; }
+    #letter.visible .intro { opacity:1; transform:none; }
+    .sign,.ending { opacity:0; transition:opacity .8s ease; }
+    .sign.shown,.ending.shown { opacity:1; }
+    .typing-cursor::after { content:"|"; color:#a84f66; animation:blink .8s steps(1) infinite; }
+    @keyframes blink { 50% { opacity:0; } }
+    .floating-heart {
+      position:fixed; bottom:-30px; color:#d77d91; opacity:.55;
+      pointer-events:none; animation:rise 9s linear forwards;
+    }
+    @keyframes pulse { 50% { transform:scale(1.2); } }
+    @keyframes rise { to { transform:translateY(-110vh); opacity:0; } }
+    @media(max-width:480px) {
+      .message { font-size:16px; }
+      .card { border-radius:20px; padding:28px 23px; }
+      .page { padding:18px 12px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after { animation:none!important; scroll-behavior:auto!important; }
+      .reveal-line { min-height:0; }
+      .intro,.sign,.ending { opacity:1; transform:none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="eyebrow">Một món quà nhỏ dành riêng cho em</div>
+      <div class="flower">🌷</div>
+      <h1>Happy New Year<br>2027</h1>
+      <div class="subtitle">GỬI ĐẾN NGƯỜI VỢ THƯƠNG NHẤT</div>
+      <div class="open-wrap">
+        <button id="openButton" type="button">Mở lời chúc của chồng ❤️</button>
+      </div>
+
+      <div id="letter">
+        <div class="rule"></div>
+        <h2 class="intro">Vợ iu à…</h2>
+        <p class="message reveal-line">Vậy là chúng mình lại cùng nhau bước sang một năm mới rồi.</p>
+        <p class="message reveal-line">Chồng chúc vợ iu một năm 2027 thật nhiều niềm vui, luôn gặp may mắn, bình an và hạnh phúc.</p>
+        <p class="message reveal-line">Mong rằng những điều tốt đẹp nhất sẽ đến với em; những ngày mệt mỏi sẽ qua nhanh, còn nụ cười thì sẽ luôn ở lại.</p>
+        <p class="message reveal-line">Cảm ơn em vì đã ở bên chồng, cùng chồng chia sẻ những khoảnh khắc vui buồn và làm cho cuộc sống này trở nên ấm áp hơn.</p>
+        <p class="message reveal-line">Năm mới, chồng không mong gì quá lớn lao. Chỉ mong cả hai luôn thương nhau, cùng cố gắng, cùng trưởng thành và nắm tay nhau đi qua thật nhiều mùa năm mới nữa.</p>
+        <p class="message reveal-line">Chúc vợ iu luôn xinh đẹp, khỏe mạnh, gặp nhiều điều may và lúc nào cũng cảm nhận được mình được yêu thương.</p>
+        <p class="message reveal-line">Chồng yêu vợ nhiều lắm. Mãi bên chồng nhé!</p>
+        <div class="sign">Yêu vợ thật nhiều,<br>Chồng của vợ <span class="heart">♥</span></div>
+        <div class="ending">2027 — Mình vẫn chọn nhau. <span class="heart">❤️</span></div>
+      </div>
+
+      <div class="music" id="musicStatus">♪ Nhấn mở lời chúc để bắt đầu</div>
+      <audio id="backgroundMusic" loop preload="none"></audio>
+      <div class="footer">Được tạo bằng tất cả sự yêu thương · 01.01.2027</div>
+    </section>
+  </main>
+
+  <script>
+    const openButton = document.getElementById("openButton");
+    const letter = document.getElementById("letter");
+    const music = document.getElementById("backgroundMusic");
+    const musicStatus = document.getElementById("musicStatus");
+    let hasOpened = false;
+
+    function addFloatingHeart() {
+      const heart = document.createElement("span");
+      heart.className = "floating-heart";
+      heart.textContent = Math.random() > .5 ? "♥" : "♡";
+      heart.style.left = (Math.random() * 100) + "vw";
+      heart.style.fontSize = (13 + Math.random() * 15) + "px";
+      document.body.appendChild(heart);
+      window.setTimeout(() => heart.remove(), 9500);
+    }
+
+    const pause = (ms) => new Promise(resolve => window.setTimeout(resolve, ms));
+
+    // Intl.Segmenter keeps Vietnamese letters and their combining tone marks together.
+    function splitGraphemes(value) {
+      if (window.Intl && Intl.Segmenter) {
+        const segmenter = new Intl.Segmenter("vi", { granularity: "grapheme" });
+        return Array.from(segmenter.segment(value), item => item.segment);
+      }
+      return Array.from(value);
+    }
+
+    async function typeParagraph(paragraph) {
+      const fullText = paragraph.dataset.fullText || paragraph.textContent;
+      paragraph.dataset.fullText = fullText;
+      paragraph.textContent = "";
+      paragraph.classList.add("typing-cursor");
+      const pieces = splitGraphemes(fullText);
+      for (const piece of pieces) {
+        paragraph.append(document.createTextNode(piece));
+        const isPunctuation = /[，。！？；：,.!?;:]/u.test(piece);
+        await pause(isPunctuation ? 190 : 34);
+      }
+      paragraph.classList.remove("typing-cursor");
+    }
+
+    openButton.addEventListener("click", async () => {
+      if (hasOpened) return;
+      hasOpened = true;
+      openButton.disabled = true;
+      openButton.style.display = "none";
+      letter.classList.add("visible");
+
+      music.src = "./music.mp3";
+      music.volume = 0.42;
+      try {
+        await music.play();
+        musicStatus.textContent = "♪ Đang phát nhạc nền";
+      } catch (error) {
+        musicStatus.textContent = "♪ Thêm file music.mp3 cùng thư mục nếu muốn phát nhạc nền";
+      }
+
+      for (let i = 0; i < 12; i++) window.setTimeout(addFloatingHeart, i * 450);
+      window.setInterval(addFloatingHeart, 1800);
+
+      const paragraphs = Array.from(letter.querySelectorAll(".reveal-line"));
+      for (const paragraph of paragraphs) {
+        await typeParagraph(paragraph);
+        await pause(420);
+      }
+      letter.querySelector(".sign")?.classList.add("shown");
+      await pause(650);
+      letter.querySelector(".ending")?.classList.add("shown");
+    });
+  </script>
+</body>
+</html>
